@@ -18,21 +18,21 @@ Source
 
 ## Target of this work
 
-The goal of participating in this competition is to explore and get hands on experience with the huggingface framework for finetuning language models. 
+The goal of participating in this competition is to explore and get hands-on experience with the Hugging Face framework for fine-tuning language models. 
 
 ## Overview of the work
 
-I have started with finetuning a relatively small language model (deberta) for the baseline, before moving on to larger models ( Gemma 2). The finetuning of those models was done using quantization and low rank adaption techniques provided by the transformers library of huggingface. Finetuning was done on Kaggle GPUs.
-For every iteration there is a notebook for finetuning the model/qlora and saving it. For the competition submission there is a inference notebook for each model, that loads the model and makes the inference predictions. Since the competition is a code competition, the inference notebooks where used for the submissions. 
-The iterations have shown that the accuracy could be improved mainly by increasing the size of the finetuned models.
+I have started with fine-tuning a relatively small language model (DeBERTa) for the baseline, before moving on to larger models ( Gemma 2). The fine-tuning of those models was done using quantization and low-rank adaptation techniques provided by the transformers library of Hugging Face. Fine-tuning was done on Kaggle GPUs.
+For every iteration there is a notebook for fine-tuning the model/qlora and saving it. For the competition submission there is a inference notebook for each model, that loads the model and makes the inference predictions. Since the competition is a code competition, the inference notebooks were used for the submissions. 
+The iterations have shown that the accuracy could be improved mainly by increasing the size of the fine-tuned models.
 
 Notebooks:
-- [V1 Deberta Finetuning](notebooks/V1_deberta_train.ipynb)
 - [V1 Deberta Inference](notebooks/V1_deberta_inference.ipynb)
-- [V2 Deberta Finetuning](notebooks/V2_deberta_train.ipynb)
+- [V1 Deberta Fine-tuning](notebooks/V1_deberta_train.ipynb)
 - [V2 Deberta Inference](notebooks/V2_deberta_inference.ipynb)
-- [V3 Gemma 2B Finetuning](notebooks/V3-gemma2-2b-train.ipynb)
-- [V3 Gemma 2B Inference](notebooks/V3-gemma2-2b-inference.ipynb)
-- [V4 Gemma 9B Finetuning](notebooks/V4-gemma2-9b_train.ipynb)
+- [V2 Deberta Fine-tuning](notebooks/V2_deberta_train.ipynb)
+- [V3 Gemma 2B Inference](notebooks/V3-gemma2-2b_inference.ipynb)
+- [V3 Gemma 2B Fine-tuning](notebooks/V3-gemma2-2b_train.ipynb)
 - [V4 Gemma 9B Inference](notebooks/V4-gemma2-9b_inference.ipynb)
+- [V4 Gemma 9B Fine-tuning](notebooks/V4-gemma2-9b_train.ipynb)
 
